@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <NoWarn>$(NoWarn);CA2225;CA1716;CA1819;CA1030;CA1000</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\Common\CashFlow.Common.Domain\CashFlow.Common.Domain.csproj" />
+  </ItemGroup>
+
+</Project>

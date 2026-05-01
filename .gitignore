@@ -1,0 +1,36 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+.vscode/
+*.DotSettings.user
+
+# NuGet
+*.nupkg
+.nuget/
+packages/
+
+# EF Core migrations (keep source, ignore tool output)
+*.mssql.bak
+
+# Docker volumes
+.containers/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Rider
+.idea/
+
+# Test results
+TestResults/
+coverage/
+*.trx
+*.coverage
+*.coveragexml
+
+# Publish output
+publish/

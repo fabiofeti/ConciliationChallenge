@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- Intentional DDD patterns: implicit operator, Error type name, array property, Raise method, static generic factory -->
+    <NoWarn>CA2225;CA1716;CA1819;CA1030;CA1000</NoWarn>
+  </PropertyGroup>
+
+</Project>
+

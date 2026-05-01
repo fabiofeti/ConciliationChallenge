@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <PackageReference Include="EFCore.NamingConventions" Version="9.0.0" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\Common\CashFlow.Common.Infrastructure\CashFlow.Common.Infrastructure.csproj" />
+    <ProjectReference Include="..\CashFlow.Modules.Transactions.Application\CashFlow.Modules.Transactions.Application.csproj" />
+    <ProjectReference Include="..\CashFlow.Modules.Transactions.Presentation\CashFlow.Modules.Transactions.Presentation.csproj" />
+  </ItemGroup>
+
+</Project>

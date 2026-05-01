@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\Common\CashFlow.Common.Application\CashFlow.Common.Application.csproj" />
+    <ProjectReference Include="..\CashFlow.Modules.Transactions.Domain\CashFlow.Modules.Transactions.Domain.csproj" />
+    <ProjectReference Include="..\CashFlow.Modules.Transactions.IntegrationEvents\CashFlow.Modules.Transactions.IntegrationEvents.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\Common\CashFlow.Common.Infrastructure\CashFlow.Common.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\..\Common\CashFlow.Common.Presentation\CashFlow.Common.Presentation.csproj" />
+    <ProjectReference Include="..\..\..\Modules\Transactions\CashFlow.Modules.Transactions.IntegrationEvents\CashFlow.Modules.Transactions.IntegrationEvents.csproj" />
+    <ProjectReference Include="..\CashFlow.Modules.Consolidation.Application\CashFlow.Modules.Consolidation.Application.csproj" />
+  </ItemGroup>
+
+</Project>

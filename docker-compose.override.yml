@@ -1,0 +1,9 @@
+services:
+  cashflow.api:
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - Serilog__MinimumLevel__Default=Debug
+
+  cashflow.database:
+    ports:
+      - "5432:5432"
